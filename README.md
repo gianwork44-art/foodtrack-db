@@ -102,5 +102,27 @@ Proyecto integrador del modulo SQL del bootcamp
 
 Data Science – Soy Henry
 
+## Instrucciones de ejecución
+
+1. Crear una base de datos llamada `foodtrack` en PostgreSQL.
+2. Ejecutar los archivos SQL de la carpeta `scripts` en orden numérico.
+3. Importar los archivos CSV originales de la carpeta `data` mediante DBeaver, respetando las relaciones entre las tablas.
+4. Instalar la librería de conexión con PostgreSQL:
+
+   `python -m pip install "psycopg[binary]"`
+
+5. Ejecutar el programa de automatización:
+
+   `python cargar_datos.py`
+
+6. Introducir la contraseña de PostgreSQL.
+
+## Automatización con Python
+
+El archivo `cargar_datos.py` permite automatizar la carga de pedidos, evitar registros duplicados y almacenar los errores de inserción en la tabla `failed_orders`.
+
+## Conclusión
+
+El proyecto integra el diseño de bases de datos relacionales, SQL, Python y el control de versiones mediante Git y GitHub.
 
 
