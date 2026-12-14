@@ -86,12 +86,16 @@ Este proyecto se centra en el diseño y la implementación de una base de datos 
 
 \- Modificación estructural: Completado.
 
-\- Importación de datos: Pendiente.
+\- Importación de datos: Completado.
 
-\- Validación de datos: Pendiente.
+\- Validación de datos: Completado (13 registros).
+
+\- Diagrama entidad-relacion: Completado.
 
 
+## Diagrama entidad-relación (ERD)
 
+![Diagrama entidad-relación](foodtruck_erd.png)
 
 
 Proyecto integrador del modulo SQL del bootcamp
